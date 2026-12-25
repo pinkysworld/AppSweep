@@ -1,5 +1,7 @@
 // AppSweep Marketing Website - JavaScript
 
+const scrollBehavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+
 document.addEventListener('DOMContentLoaded', function() {
     // Mobile menu toggle
     const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
@@ -36,17 +38,17 @@ document.addEventListener('DOMContentLoaded', function() {
     // Smooth scroll for anchor links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function(e) {
-            e.preventDefault();
-            const target = document.querySelector(this.getAttribute('href'));
+            const target = this.hash && document.querySelector(this.hash);
             
             if (target) {
+                e.preventDefault();
                 const headerOffset = 80;
                 const elementPosition = target.getBoundingClientRect().top;
                 const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
 
                 window.scrollTo({
                     top: offsetPosition,
-                    behavior: 'smooth'
+                    behavior: scrollBehavior
                 });
             }
         });
@@ -87,28 +89,6 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    // Fade in animations on scroll
-    const observerOptions = {
-        root: null,
-        rootMargin: '0px',
-        threshold: 0.1
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('fade-in');
-                observer.unobserve(entry.target);
-            }
-        });
-    }, observerOptions);
-
-    // Observe elements for animation
-    document.querySelectorAll('.feature-card, .source-card, .step-card, .testimonial-card, .tutorial-card').forEach(el => {
-        el.style.opacity = '0';
-        observer.observe(el);
-    });
-
     // Tutorial navigation
     const tutorialLinks = document.querySelectorAll('[data-tutorial]');
     
@@ -145,7 +125,7 @@ function showTutorial(id) {
     const tutorial = document.querySelector(`#${id}`);
     if (tutorial) {
         tutorial.style.display = 'block';
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        window.scrollTo({ top: 0, behavior: scrollBehavior });
     }
 }
 
@@ -159,5 +139,5 @@ function hideTutorial() {
         t.style.display = 'none';
     });
     
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: scrollBehavior });
 }

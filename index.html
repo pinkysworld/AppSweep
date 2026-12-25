@@ -21,15 +21,11 @@
     <meta name="twitter:image" content="https://pinkysworld.github.io/AppSweep/images/og-image.png">
 
     <title>AppSweep - Universal App Updater for macOS</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="apple-touch-icon" sizes="180x180" href="images/favicon.png">
     <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
-<body>
+<body class="home">
     <!-- Navigation -->
     <nav class="navbar">
         <div class="container nav-container">
@@ -45,288 +41,100 @@
                 <li><a href="support.html">Support</a></li>
             </ul>
             <span class="btn btn-primary" aria-disabled="true">Currently unavailable</span>
-            <button class="mobile-menu-btn" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container hero-content">
-            <div class="hero-badge">
-                <span>🎉</span> Direct download with update notifications
-            </div>
-            <h1>Keep your apps <span class="gradient-text">fresh</span></h1>
-            <p class="hero-subtitle">The universal app updater for macOS. Find updates for all your apps and open official update links with one click — Sparkle, GitHub, Electron, App Store, and more.</p>
-            <div class="hero-buttons">
-                <span class="btn btn-primary btn-large" aria-disabled="true">Currently unavailable</span>
-                <a href="#features" class="btn btn-secondary btn-large">Learn More</a>
-            </div>
-            <div class="hero-note">
-                AppSweep is currently not available for purchase.
-            </div>
-            <div class="hero-meta">
-                <span>macOS 14.0+ (Sonoma)</span>
-                <span class="separator">•</span>
-                <span>Apple Silicon and Intel</span>
-                <span class="separator">•</span>
-                <span>Currently not available for purchase</span>
-            </div>
-        </div>
-        <div class="hero-image">
-            <div class="app-window">
-                <div class="window-header">
-                    <div class="window-buttons">
-                        <span class="btn-close"></span>
-                        <span class="btn-minimize"></span>
-                        <span class="btn-maximize"></span>
-                    </div>
-                    <span class="window-title">AppSweep</span>
-                </div>
-                <div class="window-content">
-                    <div class="sidebar-mock">
-                        <div class="sidebar-item active">
-                            <span>📦</span> All Apps
-                            <span class="badge">47</span>
-                        </div>
-                        <div class="sidebar-item update">
-                            <span>🔄</span> Updates
-                            <span class="badge orange">5</span>
-                        </div>
-                        <div class="sidebar-item">
-                            <span>✓</span> Up to Date
-                            <span class="badge">42</span>
-                        </div>
-                    </div>
-                    <div class="content-mock">
-                        <div class="app-row">
-                            <div class="app-icon">🎨</div>
-                            <div class="app-info">
-                                <span class="app-name">Sketch</span>
-                                <span class="app-version">99.0 → 100.1</span>
-                            </div>
-                            <button class="update-btn">Update</button>
-                        </div>
-                        <div class="app-row">
-                            <div class="app-icon">💻</div>
-                            <div class="app-info">
-                                <span class="app-name">VS Code</span>
-                                <span class="app-version">1.85 → 1.86</span>
-                            </div>
-                            <button class="update-btn">Update</button>
-                        </div>
-                        <div class="app-row">
-                            <div class="app-icon">🦊</div>
-                            <div class="app-info">
-                                <span class="app-name">Firefox</span>
-                                <span class="app-version">121.0 → 122.0</span>
-                            </div>
-                            <button class="update-btn">Update</button>
-                        </div>
-                    </div>
+    <main>
+        <header class="container intro">
+            <h1>Keep your apps fresh</h1>
+            <div class="intro-row">
+                <p>The universal app updater for macOS. Find updates for your apps and open official update links with one click: Sparkle, GitHub, Electron and App Store.</p>
+                <div class="status">
+                    <strong>Currently unavailable</strong>
+                    <p>AppSweep is currently not available for purchase.</p>
+                    <p>macOS 14.0+ (Sonoma), Apple Silicon and Intel</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </header>
 
-    <!-- Problem Section -->
-    <section class="problem-section">
-        <div class="container">
-            <div class="problem-content">
-                <span class="section-badge">The Problem</span>
-                <h2>Keeping macOS apps updated is a mess</h2>
-                <p>With no built-in solution in macOS, keeping third-party apps updated is harder than ever. Security vulnerabilities pile up, new features are missed, and manually checking each app is tedious.</p>
-<p>AppSweep helps by listing your installed apps, checking their official update sources, and opening the right update link for you. Updates are still installed by you, from the original source.</p>
+        <div class="field">
+            <div class="container">
+                <div>
+                    <p class="jump"><span>7.9.2</span> <span>9.6.0</span></p>
+                    <p class="field-note">An app with an update waiting: the installed version, the new version, and what AppSweep could find out about signing and notarization.</p>
+                </div>
+                <picture><source media="(max-width: 560px)" srcset="images/appsweep-update-detail-small.webp" width="504" height="436"><img src="images/appsweep-update-detail.webp" width="1182" height="438" alt="Update Available panel in AppSweep: current version 7.9.2, new version 9.6.0.46406, trust score 85 out of 100, signature status unknown, notarized by Apple, team ID could not be verified."></picture>
             </div>
         </div>
-    </section>
 
-    <!-- Features Section -->
-    <section id="features" class="features-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-badge">Features</span>
-                <h2>Everything you need to stay updated</h2>
-                <p>AppSweep detects updates from multiple sources and opens official update links with a single click.</p>
+        <section class="container why">
+            <h2>Your apps, their update sources, the right link</h2>
+            <div>
+                <p>macOS has no built-in solution for keeping third-party apps updated, and checking each app by hand is tedious.</p>
+                <p>AppSweep helps by listing your installed apps, checking their official update sources, and opening the right update link for you. Updates are still installed by you, from the original source.</p>
             </div>
-            
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">🔍</div>
-                    <h3>Universal Detection</h3>
-                    <p>Automatically detects updates from Sparkle feeds, GitHub Releases, Electron apps and the App Store. Apps without one of these update mechanisms are not checked.</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">⚡</div>
-                    <h3>One-Click Update Links</h3>
-                    <p>Open official update pages for individual apps or batch open them all at once. No more hunting for download links.</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">🔔</div>
-                    <h3>Smart Notifications</h3>
-                    <p>Get notified when updates are available and choose digest summaries to reduce notification fatigue.</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">🔒</div>
-                    <h3>Privacy First</h3>
-                    <p>All scans happen locally on your computer. No registration required. No usage tracking. Update checks go directly to each app's own update source.</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">🛡️</div>
-                    <h3>Security Status</h3>
-                    <p>View code signing and notarization status for all apps. Identify potential security risks at a glance.</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">📋</div>
-                    <h3>Release Notes</h3>
-                    <p>Read what changed before updating. See detailed changelogs and decide which updates matter to you.</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">⏰</div>
-                    <h3>Manual Control</h3>
-                    <p>AppSweep opens official update links so you stay in control of when and how updates are installed.</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">📊</div>
-                    <h3>App Inventory Export</h3>
-                    <p>Export a complete list of all installed apps with versions. Perfect for documentation or IT compliance.</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">🎛️</div>
-                    <h3>Flexible Ignore Options</h3>
-                    <p>Skip specific apps or versions. Perfect for avoiding breaking changes or staying on LTS versions.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Update Sources Section -->
-    <section class="sources-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-badge">Coverage</span>
-                <h2>Updates from everywhere</h2>
-                <p>AppSweep supports all major update mechanisms used by macOS apps.</p>
-            </div>
-            
-            <div class="sources-grid">
-                <div class="source-card">
-                    <div class="source-icon sparkle">✨</div>
-                    <h3>Sparkle</h3>
-                    <p>The most popular update framework for macOS apps. Used by thousands of indie apps.</p>
+        <section id="features" class="container ledger">
+            <h2>What AppSweep does</h2>
+            <dl>
+                <div><dt>Release notes</dt><dd>Read what changed before updating, and decide which updates matter to you.</dd></div>
+                <div><dt>Security status</dt><dd>View code signing and notarization status for all apps.</dd></div>
+                <div><dt>Update links</dt><dd>Open the official update page for one app, or open them all at once.</dd></div>
+                <div><dt>Ignored apps and versions</dt><dd>Skip specific apps or versions, for example to stay on an LTS version.</dd></div>
+                <div><dt>Notifications</dt><dd>Get notified when updates are available. Digest summaries bundle them so you get fewer notifications.</dd></div>
+                <div><dt>Inventory export</dt><dd>Export a list of all installed apps with their versions, for documentation or IT compliance.</dd></div>
+                <div><dt>Privacy</dt><dd>All scans happen locally on your computer. No registration required. No usage tracking. Update checks go directly to each app's own update source.</dd></div>
+            </dl>
+        </section>
+
+        <section class="sources">
+            <div class="container">
+                <div>
+                    <h2>Where updates are found</h2>
+                    <p>Apps without one of these update mechanisms are not checked.</p>
                 </div>
-                
-                <div class="source-card">
-                    <div class="source-icon github">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                        </svg>
+                <ul>
+                    <li><h3>Sparkle</h3><p>The update feeds that many macOS apps already carry.</p></li>
+                    <li><h3>GitHub Releases</h3><p>New releases for apps hosted on GitHub.</p></li>
+                    <li><h3>Electron apps</h3><p>VS Code, Slack, Discord, and other Electron-based apps.</p></li>
+                    <li><h3>Mac App Store</h3><p>Pending App Store updates, listed alongside your other apps.</p></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="container first-scan">
+            <h2>The first scan</h2>
+            <ol>
+                <li><strong>Select your Applications folder.</strong> AppSweep uses secure, sandboxed access.</li>
+                <li><strong>Scan.</strong> AppSweep analyzes all installed apps and checks the update sources.</li>
+                <li><strong>Review and open the links.</strong> You install each update manually, from the source you trust.</li>
+            </ol>
+        </section>
+
+        <section id="pricing" class="included">
+            <div class="container">
+                <div>
+                    <h2>Pricing</h2>
+                    <div class="status">
+                        <strong>Currently unavailable</strong>
+                        <p>AppSweep is currently not available for purchase.</p>
                     </div>
-                    <h3>GitHub Releases</h3>
-                    <p>Automatic detection of new releases for apps hosted on GitHub.</p>
                 </div>
-                
-                <div class="source-card">
-                    <div class="source-icon electron">⚛️</div>
-                    <h3>Electron Apps</h3>
-                    <p>VS Code, Slack, Discord, and other Electron-based apps are fully supported.</p>
-                </div>
-                
-                <div class="source-card">
-                    <div class="source-icon appstore">
-                        <span aria-hidden="true">🛍️</span>
-                    </div>
-                    <h3>Mac App Store</h3>
-                    <p>See pending App Store updates alongside your other apps.</p>
-                </div>
-                
+                <ul>
+                    <li>Scan all installed applications</li>
+                    <li>Unlimited update detection</li>
+                    <li>Batch open update links</li>
+                    <li>Update notifications</li>
+                    <li>Detailed release notes</li>
+                    <li>Security and code signing status</li>
+                    <li>Export app inventory</li>
+                    <li>Ignore apps and versions</li>
+                    <li>Direct download, with in-app notifications when a new AppSweep build is available</li>
+                </ul>
             </div>
-        </div>
-    </section>
-
-    <!-- How It Works Section -->
-    <section class="how-it-works-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-badge">How It Works</span>
-                <h2>Simple as 1-2-3</h2>
-            </div>
-            
-            <div class="steps-grid">
-                <div class="step-card">
-                    <div class="step-number">1</div>
-                    <h3>Grant Access</h3>
-                    <p>Select your Applications folder. AppSweep uses secure, sandboxed access — your data stays private.</p>
-                </div>
-                
-                <div class="step-card">
-                    <div class="step-number">2</div>
-                    <h3>Scan Apps</h3>
-                    <p>AppSweep analyzes all installed apps and checks multiple sources for available updates.</p>
-                </div>
-                
-                <div class="step-card">
-                    <div class="step-number">3</div>
-                    <h3>Update All</h3>
-                    <p>Review changes and open official update links with a single click. Install manually from the source you trust.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Pricing Section -->
-    <section id="pricing" class="pricing-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-badge">Pricing</span>
-                <h2>Simple, fair pricing</h2>
-                <p>AppSweep is currently not available for purchase.</p>
-            </div>
-            
-            <div class="pricing-cards single-card">
-                <div class="pricing-card featured">
-                    <div class="featured-badge">Currently unavailable</div>
-                    <div class="pricing-header">
-                        <h3>AppSweep</h3>
-                        <p>Currently not available for purchase</p>
-                    </div>
-                    <ul class="pricing-features">
-                        <li><span class="check">✓</span> Scan all installed applications</li>
-                        <li><span class="check">✓</span> Unlimited update detection</li>
-                        <li><span class="check">✓</span> Batch open update links</li>
-                        <li><span class="check">✓</span> Smart update notifications</li>
-                        <li><span class="check">✓</span> Detailed release notes</li>
-                        <li><span class="check">✓</span> Security and code signing status</li>
-                        <li><span class="check">✓</span> Export app inventory</li>
-                        <li><span class="check">✓</span> Ignore apps and versions</li>
-                        <li><span class="check">✓</span> In-app notifications when a new AppSweep build is available</li>
-                    </ul>
-                    <span class="btn btn-primary" aria-disabled="true">Currently unavailable</span>
-                    
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="cta-section">
-        <div class="container">
-            <h2>Ready to keep your apps fresh?</h2>
-            
-            <span class="btn btn-primary btn-large" aria-disabled="true">Currently unavailable</span>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -370,7 +178,6 @@
             
             <div class="footer-bottom">
                 <p>© 2026 AppSweep. All rights reserved.</p>
-                <p>Made with ❤️ for macOS users everywhere.</p>
             </div>
         </div>
     <!-- Minh Nguyen Studios -->
