@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AppSweep Tutorials - Learn how to use the macOS app updater with step-by-step guides.">
+    <meta name="description" content="AppSweep Tutorials - Short guides to scanning, opening update links and settings.">
     <title>Tutorials - AppSweep</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/png" href="images/favicon.png">
@@ -19,7 +19,7 @@
             <ul class="nav-links">
                 <li><a href="index.html#features">Features</a></li>
                 <li><a href="index.html#pricing">Pricing</a></li>
-                <li><a href="tutorials.html" class="active">Tutorials</a></li>
+                <li><a href="help.html">Help</a></li>
                 <li><a href="faq.html">FAQ</a></li>
                 <li><a href="support.html">Support</a></li>
             </ul>
@@ -36,8 +36,8 @@
     <section class="page-header">
         <div class="container">
             <h1>Tutorials</h1>
-            <p>Step-by-step guides to help you get the most out of AppSweep.</p>
-            <p class="page-note">Direct-download builds can notify you when a newer AppSweep version is available and open the download page for the manual download.</p>
+            <p>Short guides for everyday use.</p>
+            <p class="page-note">Currently unavailable: AppSweep cannot be purchased at the moment. These guides remain for people who already use the app. AppSweep opens official update links; it does not download or install updates.</p>
         </div>
     </section>
 
@@ -45,533 +45,81 @@
     <section class="page-content">
         <div class="container">
             
-            <!-- Tutorial Overview Grid -->
-            <div class="tutorial-overview">
-                <div class="tutorial-grid">
-                    <div class="tutorial-card">
-                        <div class="tutorial-icon">🚀</div>
-                        <h3>Getting Started</h3>
-                        <p>Learn how to set up AppSweep and scan your first apps.</p>
-                        <button class="btn btn-secondary" data-tutorial="tutorial-getting-started">Read Guide</button>
-                    </div>
-                    
-                    <div class="tutorial-card">
-                        <div class="tutorial-icon">🔄</div>
-                        <h3>Updating Apps</h3>
-                        <p>Master the art of updating individual and multiple apps.</p>
-                        <button class="btn btn-secondary" data-tutorial="tutorial-updating">Read Guide</button>
-                    </div>
-                    
-                    <div class="tutorial-card">
-                        <div class="tutorial-icon">⚙️</div>
-                        <h3>Configuring Settings</h3>
-                        <p>Customize AppSweep to fit your workflow.</p>
-                        <button class="btn btn-secondary" data-tutorial="tutorial-settings">Read Guide</button>
-                    </div>
-                    
-                    <div class="tutorial-card">
-                        <div class="tutorial-icon">🔔</div>
-                        <h3>Notifications Setup</h3>
-                        <p>Set up intelligent notifications for updates.</p>
-                        <button class="btn btn-secondary" data-tutorial="tutorial-notifications">Read Guide</button>
-                    </div>
-                    
-                    <div class="tutorial-card">
-                        <div class="tutorial-icon">🔒</div>
-                        <h3>Security Features</h3>
-                        <p>Understand security status and code signing.</p>
-                        <button class="btn btn-secondary" data-tutorial="tutorial-security">Read Guide</button>
-                    </div>
-                    
-                    <div class="tutorial-card">
-                        <div class="tutorial-icon">📋</div>
-                        <h3>Managing Your App List</h3>
-                        <p>Filter, search, and organize your applications.</p>
-                        <button class="btn btn-secondary" data-tutorial="tutorial-managing">Read Guide</button>
-                    </div>
-                </div>
+            <div class="content-section">
+                <p>These short guides cover the everyday steps. The full reference is in the <a href="help.html">Help Center</a>.</p>
+                <ul>
+                    <li><a href="#tutorial-getting-started">Getting started</a></li>
+                    <li><a href="#tutorial-updating">Updating apps</a></li>
+                    <li><a href="#tutorial-settings">Settings</a></li>
+                    <li><a href="#tutorial-notifications">Notifications</a></li>
+                    <li><a href="#tutorial-security">Signing and notarization</a></li>
+                    <li><a href="#tutorial-managing">Managing your app list</a></li>
+                </ul>
             </div>
 
-            <!-- Tutorial: Getting Started -->
-            <div id="tutorial-getting-started" class="tutorial-detail" style="display: none;">
-                <button class="btn btn-secondary back-to-tutorials" style="margin-bottom: 32px;">← Back to Tutorials</button>
-                
-                <div class="tutorial-content">
-                    <h2>🚀 Getting Started with AppSweep</h2>
-                    <p>This guide will walk you through setting up AppSweep and scanning your applications for the first time.</p>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">1</div>
-                        <div class="step-content">
-                            <h3>Download and Install</h3>
-                            <p>If you bought AppSweep earlier, use the download link from your purchase receipt, open the disk image, and drag AppSweep into your Applications folder. Once installed, open AppSweep from Applications or Launchpad.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">2</div>
-                        <div class="step-content">
-                            <h3>Grant Folder Access</h3>
-                            <p>On first launch, AppSweep will ask for permission to access your Applications folder. This is required because macOS apps run in a "sandbox" and can't access files without your permission.</p>
-                            <p>Click <strong>"Grant Access"</strong> when prompted, then select your <strong>/Applications</strong> folder in the file picker and click <strong>"Select"</strong>.</p>
-                            <div class="tip-box">
-                                <strong>💡 Tip:</strong> You can also grant access to additional folders (like /Applications/Utilities or a custom apps folder) in Settings → Folder Access.
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">3</div>
-                        <div class="step-content">
-                            <h3>Initial Scan</h3>
-                            <p>AppSweep will automatically scan your Applications folder and analyze each app. This includes:</p>
-                            <ul>
-                                <li>Reading app version information</li>
-                                <li>Detecting update mechanisms (Sparkle, GitHub, etc.)</li>
-                                <li>Checking for available updates</li>
-                                <li>Verifying code signing and notarization</li>
-                            </ul>
-                            <p>The first scan may take a few minutes depending on how many apps you have installed.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">4</div>
-                        <div class="step-content">
-                            <h3>Explore the Interface</h3>
-                            <p>Once scanning is complete, you'll see the main window with three sections:</p>
-                            <ul>
-                                <li><strong>Sidebar:</strong> Filter apps by status (All Apps, Updates Available, Up to Date, Ignored) or by update source.</li>
-                                <li><strong>App List:</strong> Shows all scanned apps with version info and update status.</li>
-                                <li><strong>Detail Panel:</strong> Click any app to see detailed information, release notes, and update options.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">5</div>
-                        <div class="step-content">
-                            <h3>Your First Update</h3>
-                            <p>Click on <strong>"Updates Available"</strong> in the sidebar to see apps with pending updates. Select an app to view its release notes, then click <strong>"Update"</strong> to download and install the new version.</p>
-                            <p>Congratulations! You're now ready to keep all your Mac apps up to date with AppSweep.</p>
-                        </div>
-                    </div>
-                </div>
+            <div class="content-section" id="tutorial-getting-started">
+                <h2>Getting started</h2>
+                <p>For people who already have AppSweep. It runs on macOS 14 or later.</p>
+                <ol>
+                    <li>Open AppSweep. On first launch it asks for access to your Applications folder.</li>
+                    <li>Select the folder in the file dialog and confirm. AppSweep can only read folders you select.</li>
+                    <li>Wait for the first scan. It reads the installed versions and checks the supported update sources: Sparkle, GitHub, Electron and the App Store.</li>
+                    <li>If you keep apps elsewhere, add those folders with <strong>Add Folder</strong> in Settings. More in <a href="help.html#granting-access">Granting Folder Access</a>.</li>
+                </ol>
             </div>
 
-            <!-- Tutorial: Updating Apps -->
-            <div id="tutorial-updating" class="tutorial-detail" style="display: none;">
-                <button class="btn btn-secondary back-to-tutorials" style="margin-bottom: 32px;">← Back to Tutorials</button>
-                
-                <div class="tutorial-content">
-                    <h2>🔄 Updating Apps</h2>
-                    <p>Learn the different ways to update your applications with AppSweep.</p>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">1</div>
-                        <div class="step-content">
-                            <h3>Update Individual Apps</h3>
-                            <p>To update a single app:</p>
-                            <ol>
-                                <li>Click on the app in the list</li>
-                                <li>Review the release notes in the detail panel</li>
-                                <li>Click the <strong>"Update"</strong> button</li>
-                            </ol>
-                            <p>You can also hover over any app row and click the quick update button that appears.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">2</div>
-                        <div class="step-content">
-                            <h3>Batch Update All Apps</h3>
-                            <p>To update everything at once (requires full version):</p>
-                            <ol>
-                                <li>Click <strong>"Updates Available"</strong> in the sidebar</li>
-                                <li>Click the <strong>"Update All"</strong> button in the toolbar</li>
-                                <li>Confirm when prompted</li>
-                            </ol>
-                            <p>AppSweep will download and process each update in sequence.</p>
-                            <div class="tip-box">
-                                <strong>⌨️ Keyboard Shortcut:</strong> Press <kbd>⌘</kbd> + <kbd>⇧</kbd> + <kbd>U</kbd> to update all apps.
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">3</div>
-                        <div class="step-content">
-                            <h3>Understanding Update Types</h3>
-                            <p>AppSweep handles updates differently based on the source:</p>
-                            <ul>
-                                <li><strong>Sparkle apps:</strong> Can trigger native in-place updates</li>
-                                <li><strong>DMG downloads:</strong> Downloaded to ~/Downloads, you drag to Applications</li>
-                                <li><strong>ZIP downloads:</strong> Extracted automatically, move to Applications</li>
-                                <li><strong>App Store apps:</strong> Opens the App Store for manual update</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">4</div>
-                        <div class="step-content">
-                            <h3>Skip or Ignore Updates</h3>
-                            <p>Not every update needs to be installed immediately:</p>
-                            <ul>
-                                <li><strong>Ignore Version:</strong> Skip this specific version but get notified of future updates. Right-click an app and select "Ignore This Version".</li>
-                                <li><strong>Ignore App:</strong> Permanently hide an app from updates. Right-click and select "Ignore App".</li>
-                            </ul>
-                            <p>Manage ignored apps in Settings → Ignored Apps.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">5</div>
-                        <div class="step-content">
-                            <h3>View Update History</h3>
-                            <p>AppSweep keeps track of all updates you've performed. To view history:</p>
-                            <ol>
-                                <li>Select an app in the list</li>
-                                <li>Scroll down in the detail panel</li>
-                                <li>Expand the "Update History" section</li>
-                            </ol>
-                            <p>This shows when you last updated each app and from which version.</p>
-                        </div>
-                    </div>
-                </div>
+            <div class="content-section" id="tutorial-updating">
+                <h2>Updating apps</h2>
+                <p>AppSweep shows available updates and opens the official page. You download and install the update yourself.</p>
+                <ol>
+                    <li>Choose <strong>Updates Available</strong> in the sidebar and select an app.</li>
+                    <li>Read the release notes if the developer provides them.</li>
+                    <li>Click <strong>Open Update Link</strong>. The official update page opens, or the App Store page for App Store apps.</li>
+                    <li>Download and install the update there, then press <kbd>⌘</kbd> + <kbd>R</kbd> in AppSweep to scan again.</li>
+                    <li>To open the links for all available updates at once, press <kbd>⌘</kbd> + <kbd>⇧</kbd> + <kbd>U</kbd>.</li>
+                </ol>
             </div>
 
-            <!-- Tutorial: Settings -->
-            <div id="tutorial-settings" class="tutorial-detail" style="display: none;">
-                <button class="btn btn-secondary back-to-tutorials" style="margin-bottom: 32px;">← Back to Tutorials</button>
-                
-                <div class="tutorial-content">
-                    <h2>⚙️ Configuring Settings</h2>
-                    <p>Customize AppSweep to work exactly how you want it to.</p>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">1</div>
-                        <div class="step-content">
-                            <h3>Accessing Settings</h3>
-                            <p>Open Settings by:</p>
-                            <ul>
-                                <li>Clicking <strong>AppSweep → Settings</strong> in the menu bar</li>
-                                <li>Using the keyboard shortcut <kbd>⌘</kbd> + <kbd>,</kbd></li>
-                                <li>Clicking the gear icon in the toolbar</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">2</div>
-                        <div class="step-content">
-                            <h3>General Settings</h3>
-                            <p>Configure basic behavior:</p>
-                            <ul>
-                                <li><strong>Launch at Login:</strong> Start AppSweep automatically when you log in</li>
-                                <li><strong>Show in Menu Bar:</strong> Add a menu bar icon for quick access</li>
-                                <li><strong>Default View:</strong> Choose what section to show on launch</li>
-                                <li><strong>Download Location:</strong> Where to save downloaded updates</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">3</div>
-                        <div class="step-content">
-                            <h3>Scan Settings</h3>
-                            <p>Control how and when AppSweep scans:</p>
-                            <ul>
-                                <li><strong>Auto-scan on Launch:</strong> Automatically check for updates when opening AppSweep</li>
-                                <li><strong>Background Scanning:</strong> Periodically check for updates in the background</li>
-                                <li><strong>Scan Frequency:</strong> How often to check (hourly, daily, weekly)</li>
-                                <li><strong>Include Beta Versions:</strong> Show beta releases when available</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">4</div>
-                        <div class="step-content">
-                            <h3>Folder Access</h3>
-                            <p>Manage which folders AppSweep can scan:</p>
-                            <ul>
-                                <li>View currently authorized folders</li>
-                                <li>Add new folders (click "Add Folder")</li>
-                                <li>Remove access (select folder, click "Remove")</li>
-                            </ul>
-                            <div class="tip-box">
-                                <strong>💡 Tip:</strong> Add /Applications/Utilities if you want to include system utilities in your scans.
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">5</div>
-                        <div class="step-content">
-                            <h3>Ignored Apps</h3>
-                            <p>Manage apps you've chosen to ignore:</p>
-                            <ul>
-                                <li>View all ignored apps and versions</li>
-                                <li>Un-ignore apps to start receiving updates again</li>
-                                <li>Clear all ignored items at once</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
+            <div class="content-section" id="tutorial-settings">
+                <h2>Settings</h2>
+                <p>Open Settings with <kbd>⌘</kbd> + <kbd>,</kbd>.</p>
+                <ol>
+                    <li>Manage the application folders AppSweep may scan.</li>
+                    <li>Choose how often AppSweep checks for updates, and whether beta versions are shown.</li>
+                    <li>Review ignored apps and remove them from the list to check them again. Details in <a href="help.html#settings-general">General Settings</a> and <a href="help.html#settings-updates">Update Settings</a>.</li>
+                </ol>
             </div>
 
-            <!-- Tutorial: Notifications -->
-            <div id="tutorial-notifications" class="tutorial-detail" style="display: none;">
-                <button class="btn btn-secondary back-to-tutorials" style="margin-bottom: 32px;">← Back to Tutorials</button>
-                
-                <div class="tutorial-content">
-                    <h2>🔔 Setting Up Notifications</h2>
-                    <p>Configure AppSweep to alert you about important updates without being annoying.</p>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">1</div>
-                        <div class="step-content">
-                            <h3>Enable Notifications</h3>
-                            <p>First, make sure notifications are enabled:</p>
-                            <ol>
-                                <li>Open Settings → Notifications</li>
-                                <li>Toggle <strong>"Enable Notifications"</strong> on</li>
-                                <li>Make sure AppSweep has notification permission in System Settings → Notifications</li>
-                            </ol>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">2</div>
-                        <div class="step-content">
-                            <h3>Choose Notification Types</h3>
-                            <p>Select which events trigger notifications:</p>
-                            <ul>
-                                <li><strong>New Updates Available:</strong> When new versions are detected</li>
-                                <li><strong>Critical Security Updates:</strong> Important security patches</li>
-                                <li><strong>Download Complete:</strong> When an update finishes downloading</li>
-                                <li><strong>Scan Complete:</strong> When background scanning finishes</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">3</div>
-                        <div class="step-content">
-                            <h3>Set Notification Frequency</h3>
-                            <p>Control how often you're notified:</p>
-                            <ul>
-                                <li><strong>Immediately:</strong> Get notified as soon as updates are found</li>
-                                <li><strong>Daily Digest:</strong> One summary notification per day</li>
-                                <li><strong>Weekly Digest:</strong> One summary notification per week</li>
-                            </ul>
-                            <div class="tip-box">
-                                <strong>💡 Tip:</strong> Daily digest is a good balance between staying informed and avoiding notification fatigue.
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">4</div>
-                        <div class="step-content">
-                            <h3>Menu Bar Badge</h3>
-                            <p>If you enable the menu bar icon, you can also:</p>
-                            <ul>
-                                <li>Show update count badge on the icon</li>
-                                <li>Quickly see available updates from anywhere</li>
-                                <li>Click to open AppSweep directly to updates</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
+            <div class="content-section" id="tutorial-notifications">
+                <h2>Notifications</h2>
+                <p>AppSweep can tell you when a scan finds new updates.</p>
+                <ol>
+                    <li>Turn on automatic checks in Settings.</li>
+                    <li>Allow notifications for AppSweep in the macOS System Settings under Notifications.</li>
+                    <li>If you prefer a summary, choose the daily or weekly digest in AppSweep.</li>
+                </ol>
             </div>
 
-            <!-- Tutorial: Security -->
-            <div id="tutorial-security" class="tutorial-detail" style="display: none;">
-                <button class="btn btn-secondary back-to-tutorials" style="margin-bottom: 32px;">← Back to Tutorials</button>
-                
-                <div class="tutorial-content">
-                    <h2>🔒 Understanding Security Features</h2>
-                    <p>AppSweep helps you understand the security status of your applications.</p>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">1</div>
-                        <div class="step-content">
-                            <h3>Code Signing Status</h3>
-                            <p>Every app shows its code signing status:</p>
-                            <ul>
-                                <li><strong>🟢 Valid:</strong> App is signed by an identified developer</li>
-                                <li><strong>🟠 Ad-hoc:</strong> App is self-signed (common for open-source)</li>
-                                <li><strong>🔴 Invalid:</strong> Signature is broken or tampered with</li>
-                                <li><strong>⚪ Unsigned:</strong> App has no signature</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">2</div>
-                        <div class="step-content">
-                            <h3>Notarization Status</h3>
-                            <p>Apple's notarization confirms an app has been scanned for malware:</p>
-                            <ul>
-                                <li><strong>✓ Notarized:</strong> Apple has verified the app</li>
-                                <li><strong>✗ Not Notarized:</strong> App hasn't been submitted to Apple</li>
-                            </ul>
-                            <p>Non-notarized apps aren't necessarily unsafe, but notarized apps have an extra layer of verification.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">3</div>
-                        <div class="step-content">
-                            <h3>Viewing Security Details</h3>
-                            <p>To see full security information:</p>
-                            <ol>
-                                <li>Select an app in the list</li>
-                                <li>Look at the detail panel on the right</li>
-                                <li>Expand the "Security" section</li>
-                            </ol>
-                            <p>This shows the developer name, team ID, and signing certificate details.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">4</div>
-                        <div class="step-content">
-                            <h3>Architecture Information</h3>
-                            <p>AppSweep also shows app architecture:</p>
-                            <ul>
-                                <li><strong>Universal:</strong> Native on both Apple Silicon and Intel</li>
-                                <li><strong>Apple Silicon:</strong> Optimized for M1/M2/M3 chips</li>
-                                <li><strong>Intel:</strong> Runs via Rosetta 2 on Apple Silicon Macs</li>
-                            </ul>
-                            <p>Running native apps provides better performance and battery life.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">5</div>
-                        <div class="step-content">
-                            <h3>Update Security</h3>
-                            <p>When downloading updates, AppSweep ensures security by:</p>
-                            <ul>
-                                <li>Using HTTPS for all downloads</li>
-                                <li>Downloading only from official sources</li>
-                                <li>Verifying Sparkle feed signatures when available</li>
-                                <li>Showing the download URL before proceeding</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
+            <div class="content-section" id="tutorial-security">
+                <h2>Signing and notarization</h2>
+                <p>AppSweep reads the signing information of each app and shows it in the details.</p>
+                <ol>
+                    <li>Select an app and look at its security status.</li>
+                    <li><strong>Signed</strong> tells you that a developer signed the app and that the signature is intact.</li>
+                    <li><strong>Notarized</strong> tells you that the app passed Apple's automated scan for known malware when it was submitted. It is not a review or an approval by Apple, and no guarantee that the app is safe.</li>
+                    <li>Treat an invalid signature as a warning sign and get the app again from its developer. More in <a href="help.html#security-status">Security Status</a>.</li>
+                </ol>
             </div>
 
-            <!-- Tutorial: Managing -->
-            <div id="tutorial-managing" class="tutorial-detail" style="display: none;">
-                <button class="btn btn-secondary back-to-tutorials" style="margin-bottom: 32px;">← Back to Tutorials</button>
-                
-                <div class="tutorial-content">
-                    <h2>📋 Managing Your App List</h2>
-                    <p>Learn how to filter, search, and organize your applications.</p>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">1</div>
-                        <div class="step-content">
-                            <h3>Using the Sidebar</h3>
-                            <p>The sidebar provides quick filters:</p>
-                            <ul>
-                                <li><strong>All Apps:</strong> Show everything AppSweep has found</li>
-                                <li><strong>Updates Available:</strong> Apps with pending updates (orange badge)</li>
-                                <li><strong>Up to Date:</strong> Apps running the latest version</li>
-                                <li><strong>Ignored:</strong> Apps you've chosen to skip</li>
-                            </ul>
-                            <p>Below these, you can filter by update source (Sparkle, GitHub, etc.).</p>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">2</div>
-                        <div class="step-content">
-                            <h3>Searching Apps</h3>
-                            <p>Use the search bar to find specific apps:</p>
-                            <ul>
-                                <li>Type any part of the app name</li>
-                                <li>Search by developer name</li>
-                                <li>Search by bundle identifier</li>
-                            </ul>
-                            <div class="tip-box">
-                                <strong>⌨️ Keyboard Shortcut:</strong> Press <kbd>⌘</kbd> + <kbd>F</kbd> to focus the search bar.
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">3</div>
-                        <div class="step-content">
-                            <h3>Sorting Options</h3>
-                            <p>Sort the app list by:</p>
-                            <ul>
-                                <li><strong>Name:</strong> Alphabetically by app name</li>
-                                <li><strong>Last Updated:</strong> When you last updated each app</li>
-                                <li><strong>Update Available:</strong> Apps with updates first</li>
-                                <li><strong>Size:</strong> Largest apps first</li>
-                            </ul>
-                            <p>Click the column header to sort, click again to reverse.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">4</div>
-                        <div class="step-content">
-                            <h3>Exporting Your App List</h3>
-                            <p>Export a complete inventory of your apps (full version):</p>
-                            <ol>
-                                <li>Go to File → Export App List</li>
-                                <li>Choose format (CSV or JSON)</li>
-                                <li>Select what to include (all apps, with updates, etc.)</li>
-                                <li>Click Export and choose save location</li>
-                            </ol>
-                            <p>Great for documentation, IT audits, or migrating to a new Mac.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="tutorial-step">
-                        <div class="step-indicator">5</div>
-                        <div class="step-content">
-                            <h3>Keyboard Navigation</h3>
-                            <p>Navigate efficiently with keyboard shortcuts:</p>
-                            <table class="shortcuts-table">
-                                <tr>
-                                    <td><kbd>↑</kbd> / <kbd>↓</kbd></td>
-                                    <td>Move between apps</td>
-                                </tr>
-                                <tr>
-                                    <td><kbd>⌘</kbd> + <kbd>1-4</kbd></td>
-                                    <td>Switch sidebar sections</td>
-                                </tr>
-                                <tr>
-                                    <td><kbd>Space</kbd></td>
-                                    <td>Quick Look selected app</td>
-                                </tr>
-                                <tr>
-                                    <td><kbd>⌘</kbd> + <kbd>I</kbd></td>
-                                    <td>Show detailed info</td>
-                                </tr>
-                                <tr>
-                                    <td><kbd>⌘</kbd> + <kbd>⌫</kbd></td>
-                                    <td>Ignore selected app</td>
-                                </tr>
-                            </table>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Video Tutorials Coming Soon -->
-            <div class="content-section text-center" style="margin-top: 64px;">
-                <h2>🎬 Video Tutorials</h2>
-                <p style="margin-bottom: 16px;">Video tutorials are coming soon! In the meantime, check out our written guides above or contact support if you need help.</p>
-                <a href="support.html" class="btn btn-secondary">Contact Support</a>
+            <div class="content-section" id="tutorial-managing">
+                <h2>Managing your app list</h2>
+                <p>Find, hide and export apps.</p>
+                <ol>
+                    <li>Use the sidebar to show all apps, available updates, apps that are up to date, or ignored apps.</li>
+                    <li>Use search to find an app by name.</li>
+                    <li>Right-click an app to ignore it, or skip a single version.</li>
+                    <li>Export the list in Settings under Reports as CSV, JSON or PDF. More in <a href="help.html#settings-reports">Reports and Export</a>.</li>
+                </ol>
             </div>
 
         </div>
@@ -583,10 +131,10 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <a href="index.html" class="logo">
-                        <span class="logo-icon">🍃</span>
+                        <img class="logo-icon" src="images/favicon.png" alt="AppSweep icon">
                         <span class="logo-text">AppSweep</span>
                     </a>
-                    <p>Keep your Mac fresh.<br>The universal app updater for macOS.</p>
+                    <p>Keep your apps fresh.<br>The universal app updater for macOS.</p>
                 </div>
                 
                 <div class="footer-links">
@@ -594,7 +142,7 @@
                     <ul>
                         <li><a href="index.html#features">Features</a></li>
                         <li><a href="index.html#pricing">Pricing</a></li>
-                        <li><a href="tutorials.html">Tutorials</a></li>
+                        <li><a href="help.html">Help</a></li>
                         <li><a href="faq.html">FAQ</a></li>
                     </ul>
                 </div>
@@ -620,7 +168,7 @@
             
             <div class="footer-bottom">
                 <p>&copy; 2026 AppSweep. All rights reserved.</p>
-                <p>Made with ❤️ for Mac users everywhere.</p>
+                <p>Made with ❤️ for macOS users everywhere.</p>
             </div>
         </div>
     <!-- Minh Nguyen Studios -->

@@ -82,7 +82,7 @@
                                 <p>AppSweep stands out in several ways:</p>
                                 <ul>
                                     <li><strong>No Homebrew required:</strong> Unlike some alternatives, AppSweep works standalone without requiring command-line tools.</li>
-                                    <li><strong>Direct download:</strong> AppSweep is fully sandboxed, signed, and notarized for safe macOS distribution.</li>
+                                    <li><strong>Sandboxed:</strong> AppSweep runs in the App Sandbox and can only read folders you select.</li>
                                     <li><strong>Multiple update sources:</strong> We support Sparkle, GitHub, Electron and the App Store.</li>
                                     <li><strong>Privacy-focused:</strong> All scanning happens locally, and we don't track your usage.</li>
                                     <li><strong>No subscription:</strong> Earlier purchases were one-time, with no recurring fees.</li>
@@ -107,7 +107,7 @@
                                 <p>Yes! AppSweep is designed with security in mind:</p>
                                 <ul>
                                     <li><strong>Sandboxed:</strong> Runs in Apple's App Sandbox with limited system access.</li>
-                                    <li><strong>Code-signed & notarized:</strong> Verified by Apple for malware-free distribution.</li>
+                                    <li><strong>Folder access:</strong> AppSweep can only read folders you select yourself.</li>
                                     <li><strong>No admin access required:</strong> AppSweep opens official update links; you install manually.</li>
                                     <li><strong>Official sources only:</strong> Update links point to official developer sources.</li>
                                 </ul>
@@ -254,7 +254,7 @@
                                 <p>AppSweep shows security information for each update:</p>
                                 <ul>
                                     <li><strong>Code Signing:</strong> Whether the app is signed by a verified developer</li>
-                                    <li><strong>Notarization:</strong> Whether Apple has verified the app is free of malware</li>
+                                    <li><strong>Notarization:</strong> Whether the app passed Apple's automated notarization scan for known malware. This is not a guarantee that the app is safe</li>
                                     <li><strong>Source:</strong> Where the update link points</li>
                                 </ul>
                                 <p>Update links point to official sources (developer websites, GitHub, App Store) — never to AppSweep servers.</p>
@@ -349,7 +349,7 @@
                                     <li><strong>Check folder access:</strong> Go to Settings → Folder Access and make sure your Applications folder is listed.</li>
                                     <li><strong>Re-grant permission:</strong> Remove and re-add the Applications folder.</li>
                                     <li><strong>Force refresh:</strong> Press ⌘R or click the refresh button to rescan.</li>
-                                    <li><strong>Check app location:</strong> AppSweep only scans /Applications, not other locations.</li>
+                                    <li><strong>Check app location:</strong> AppSweep scans only folders you have given it access to. By default that is your Applications folder; you can add more with <strong>Add Folder</strong> in Settings.</li>
                                 </ol>
                                 <p>If an app still isn't detected, it might not have a supported update mechanism. You can report missing apps to us.</p>
                             </div>

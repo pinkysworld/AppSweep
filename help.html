@@ -381,16 +381,16 @@
 
             <!-- GETTING STARTED -->
             <h2 id="introduction">Introduction</h2>
-            <p>AppSweep is a powerful yet easy-to-use application that helps you keep all your macOS applications up to date. Unlike the Mac App Store, which only handles apps purchased through Apple, AppSweep can detect updates from any source and open the official update link for you.</p>
+            <p>AppSweep is a powerful yet easy-to-use application that helps you keep all your macOS applications up to date. It checks supported update sources for the apps it finds and opens the official update link for you.</p>
             
             <h3>What AppSweep Does</h3>
             <ul>
-                <li>Scans your Mac for all installed applications</li>
-                <li>Detects available updates from multiple sources (Sparkle, GitHub, Electron, App Store, and more)</li>
+                <li>Scans the folders you have given it access to (your Applications folder by default)</li>
+                <li>Detects available updates from multiple sources (Sparkle, GitHub, Electron and the App Store)</li>
                 <li>Opens official update links with a single click for manual installation</li>
                 <li>Keeps track of your update history</li>
                 <li>Notifies you when new updates are available</li>
-                <li>Shows security status for all your applications</li>
+                <li>Shows signing and notarization status for the scanned applications</li>
             </ul>
             <div class="help-card info">
                 <h4>ℹ️ Direct Download Edition</h4>
@@ -428,7 +428,7 @@
             
             <div class="help-card info">
                 <h4>ℹ️ About Security and Privacy</h4>
-                <p>AppSweep uses macOS security-scoped bookmarks to remember your folder access. This is the secure, Apple-recommended way to access files. Your data never leaves your Mac, and AppSweep cannot access any folders you have not explicitly granted access to.</p>
+                <p>AppSweep uses macOS security-scoped bookmarks to remember your folder access. This is the secure, Apple-recommended way to access files. Your app inventory is stored on your Mac. To check for updates, AppSweep contacts the update sources of your apps directly. AppSweep cannot access any folders you have not explicitly granted access to.</p>
             </div>
 
             <h3>Adding Additional Folders</h3>
@@ -740,11 +740,11 @@
             <div class="feature-grid">
                 <div class="feature-item">
                     <h4><span class="status-indicator green">✓ Verified</span></h4>
-                    <p>The app is properly code-signed by an identified developer and notarized by Apple. This is the highest level of trust.</p>
+                    <p>The app is properly code-signed by an identified developer and notarized by Apple. This tells you who signed the app and that it passed an automated scan. It is not a guarantee that the app is safe.</p>
                 </div>
                 <div class="feature-item">
                     <h4><span class="status-indicator green">✓ Signed</span></h4>
-                    <p>The app is code-signed by a developer but has not been notarized by Apple. Still trustworthy for most purposes.</p>
+                    <p>The app is code-signed by a developer but has not been notarized by Apple. This alone does not mean the app is unsafe.</p>
                 </div>
                 <div class="feature-item">
                     <h4><span class="status-indicator orange">⚠ Unsigned</span></h4>
@@ -757,10 +757,10 @@
             </div>
 
             <h3>Notarization</h3>
-            <p>Notarization is Apple's process of scanning apps for malware. A notarized app has been verified by Apple as safe to run.</p>
+            <p>Notarization is an automated scan by Apple for known malware and code-signing problems, done when the developer submits the app. It is not an app review, an approval or a guarantee of safety.</p>
             <ul>
-                <li><strong>Notarized:</strong> Apple has scanned and approved the app</li>
-                <li><strong>Not Notarized:</strong> The app has not been submitted to Apple for scanning</li>
+                <li><strong>Notarized:</strong> The app passed Apple's automated scan when it was submitted</li>
+                <li><strong>Not Notarized:</strong> No notarization was found for the app</li>
             </ul>
 
             <h2 id="keyboard-shortcuts">Keyboard Shortcuts</h2>
